@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage
+.coverage
+.tox/
+nosetests.xml
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# files
+passwords.txt
